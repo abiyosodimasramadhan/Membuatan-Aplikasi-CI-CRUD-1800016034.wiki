@@ -18,7 +18,24 @@
 
 ![10](https://user-images.githubusercontent.com/62317755/87703152-9412d100-c7c4-11ea-9a04-0ade5fcf8b55.JPG)
 
--
+- Kita akan menambahkan data dan seperti ini tampilan input dari menambahkan data.
+
+![5](https://user-images.githubusercontent.com/62317755/87703572-49458900-c7c5-11ea-8552-849f6e512f12.JPG)
+
+- Kemudian membuat view : Application/views/v_input.php
+
+![11](https://user-images.githubusercontent.com/62317755/87703809-9a557d00-c7c5-11ea-8461-41a0a45661fa.JPG)
+
+- Kita membuat controller: Application/Controllers/crud.php
+
+![12](https://user-images.githubusercontent.com/62317755/87704015-e6082680-c7c5-11ea-9f62-92e433d4d82c.JPG)
+
+- Kemudian membuat models: Application/models/m_data.php
+
+![13](https://user-images.githubusercontent.com/62317755/87704316-6d559a00-c7c6-11ea-8e19-f79af9e59c07.JPG)
+
+
+
 
 
 
