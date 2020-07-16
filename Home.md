@@ -46,6 +46,14 @@
 
 ![14](https://user-images.githubusercontent.com/62317755/87705702-819a9680-c7c8-11ea-8492-27264bd8edc5.JPG)
 
+- Kemudian membuat models: Application/models/m_data.php
+
+![16](https://user-images.githubusercontent.com/62317755/87706366-94fa3180-c7c9-11ea-91a7-a43191e2a2ee.JPG)
+
+- Kemudian membuat view : Application/views/v_edit.php
+
+![17](https://user-images.githubusercontent.com/62317755/87706551-e7d3e900-c7c9-11ea-9239-445a1c3ad750.JPG)
+
 
 
 
