@@ -34,6 +34,10 @@
 
 ![13](https://user-images.githubusercontent.com/62317755/87704316-6d559a00-c7c6-11ea-8e19-f79af9e59c07.JPG)
 
+- Data yang berhasil kita tambahkan.
+
+![6](https://user-images.githubusercontent.com/62317755/87704442-983fee00-c7c6-11ea-847e-d1769e58bc1c.JPG)
+
 
 
 
