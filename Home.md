@@ -54,7 +54,13 @@
 
 ![17](https://user-images.githubusercontent.com/62317755/87706551-e7d3e900-c7c9-11ea-9239-445a1c3ad750.JPG)
 
+- Sebelum di edit data
 
+![18](https://user-images.githubusercontent.com/62317755/87707121-ccb5a900-c7ca-11ea-884d-8af1a3a6ba53.JPG)
+
+- Sesudah di edit.
+
+![19](https://user-images.githubusercontent.com/62317755/87707125-ce7f6c80-c7ca-11ea-9fe6-c6d0231ed5c9.JPG)
 
 
 
