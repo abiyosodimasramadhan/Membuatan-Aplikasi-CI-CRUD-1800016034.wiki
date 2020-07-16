@@ -38,6 +38,14 @@
 
 ![6](https://user-images.githubusercontent.com/62317755/87704442-983fee00-c7c6-11ea-847e-d1769e58bc1c.JPG)
 
+- Selanjutnya kita akan mengedit data dan menghapus data
+
+![15](https://user-images.githubusercontent.com/62317755/87705700-7fd0d300-c7c8-11ea-8ecb-65c7b9cb3cd3.JPG)
+
+- Kita membuat controller: Application/Controllers/crud.php
+
+![14](https://user-images.githubusercontent.com/62317755/87705702-819a9680-c7c8-11ea-8492-27264bd8edc5.JPG)
+
 
 
 
