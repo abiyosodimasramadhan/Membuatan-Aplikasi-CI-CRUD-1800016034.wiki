@@ -14,4 +14,9 @@
 
 ![9](https://user-images.githubusercontent.com/62317755/87702625-d4258400-c7c3-11ea-8b1d-e610d3c08669.JPG)
 
+- kemudian kita membuat Data base dengan nama ci_crud table user
+
+![10](https://user-images.githubusercontent.com/62317755/87703152-9412d100-c7c4-11ea-9a04-0ade5fcf8b55.JPG)
+
+
 
