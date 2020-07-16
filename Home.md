@@ -62,6 +62,14 @@
 
 ![19](https://user-images.githubusercontent.com/62317755/87707125-ce7f6c80-c7ca-11ea-9fe6-c6d0231ed5c9.JPG)
 
+- Data yang akan kita hapus.
+
+![20](https://user-images.githubusercontent.com/62317755/87707436-4ea5d200-c7cb-11ea-88b7-6db584119f90.JPG)
+
+- Data yang berhasil kita hapus.
+
+![21](https://user-images.githubusercontent.com/62317755/87707440-506f9580-c7cb-11ea-9eef-9fb2c0a0be0b.JPG)
+
 
 
 
